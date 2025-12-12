@@ -1,0 +1,13 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Max Lastname",
+      "age": 15,
+      "course": "Web Development",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "email": "max.lasname@example.com",
+      "isEnrolled": true
+    }
+  ]
+}
